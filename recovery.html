@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Восстановление пароля | BrainrotShop</title>
+    <link rel="stylesheet" href="./css/style-recovery.css">
+    <!-- <link rel="stylesheet" href="./css/style-adaptive.css"> -->
+    <link rel="stylesheet" href="./css/style-adaptive-v2.css">
+</head>
+<body>
+        <nav>
+            <a href="./index.html" class="logo-mobile">BRAINROT</a>
+
+            <div class="logo">BRAINROT</div>
+            
+            <div class="nav-center">
+                <ul class="nav-links">
+                    <li><a href="./index.html">Главная</a></li>
+                    <li><a href="./figures.html">Фигурки</a></li>
+                    <li><a href="./about.html">О нас</a></li>
+                    <li><a href="./contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav-auth">
+                <a href="./login.html" class="auth-btn login-btn">Войти</a>
+                <a href="./registration.html" class="auth-btn register-btn">Регистрация</a>
+            </div>
+        </nav>
+    
+        <section class="password-recovery-page">
+            <div class="recovery-container">
+                <div class="recovery-card">
+                    <div class="recovery-header">
+                        <div class="recovery-icon">🔒</div>
+                        <h1>Восстановление пароля</h1>
+                        <p>Введите email, указанный при регистрации, и мы вышлем инструкции по восстановлению пароля</p>
+                    </div>
+    
+                    <div class="recovery-steps">
+                        <div class="step active">
+                            <div class="step-circle">1</div>
+                            <div class="step-text">Ввод email</div>
+                        </div>
+                        <div class="step">
+                            <div class="step-circle">2</div>
+                            <div class="step-text">Подтверждение</div>
+                        </div>
+                        <div class="step">
+                            <div class="step-circle">3</div>
+                            <div class="step-text">Новый пароль</div>
+                        </div>
+                    </div>
+    
+                    <div class="info-box">
+                        <h3>📧 Как это работает?</h3>
+                        <p>Мы отправим на ваш email ссылку для сброса пароля. Ссылка будет активна в течение 1 часа.</p>
+                    </div>
+                <form id="recoveryForm">
+                    <div class="form-group">
+                        <label for="email">Электронная почта</label>
+                        <input type="email" id="email" placeholder="your@email.com" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-icon">📨</span>
+                        ОТПРАВИТЬ ИНСТРУКЦИИ
+                    </button>
+                </form>
+
+                <div class="message success" id="successMessage">
+                    ✅ Инструкции по восстановлению пароля отправлены на ваш email!
+                </div>
+
+                <div class="recovery-links">
+                    <a href="./login.html">← Вернуться к входу</a>
+                    <a href="./registration.html">Нет аккаунта? Зарегистрируйтесь</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="privacy.html">Политика конфиденциальности</a>
+            </div>
+            <p class="copyright">© 2025 BRAINROT FIGURES. Все права защищены.</p>
+        </div>
+    </footer>
+    <script src="./js/recovery.js"></script>
+</body>
+</html>

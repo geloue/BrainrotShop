@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Олег Соколов, Глеб Галкин">
+    <title>Регистрация | BrainrotShop</title>
+    <link rel="stylesheet" href="./css/style-registration.css">
+    <!-- <link rel="stylesheet" href="./css/style-adaptive.css"> -->
+    <link rel="stylesheet" href="./css/style-adaptive-v2.css">
+</head>
+<body>
+    <nav>
+        <a href="./index.html" class="logo-mobile">BRAINROT</a>
+
+        <div class="logo">BRAINROT</div>
+        
+        <div class="nav-center">
+            <ul class="nav-links">
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./figures.html">Фигурки</a></li>
+                <li><a href="./about.html">О нас</a></li>
+                <li><a href="./contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+        
+        <div class="nav-auth">
+            <a href="./login.html" class="auth-btn login-btn">Войти</a>
+            <a href="./registration.html" class="auth-btn register-btn">Регистрация</a>
+        </div>
+    </nav>
+
+        <section class="registration-page">
+            <div class="registration-container">
+                <div class="registration-card">
+                    <div class="registration-header">
+                        <h1>СОЗДАТЬ АККАУНТ</h1>
+                        <p>Присоединяйтесь к сообществу Brainrot Figures</p>
+                    </div>
+    
+                    <form id="registrationForm">
+                        <div class="form-group">
+                            <label for="username">Имя пользователя</label>
+                            <input type="text" id="username" placeholder="Придумайте уникальное имя" required>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="email">Электронная почта</label>
+                            <input type="email" id="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Пароль</label>
+                            <input type="password" id="password" placeholder="Не менее 8 символов" required minlength="8">
+                            <div class="password-strength">
+                                <div class="password-strength-bar"></div>
+                            </div>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="confirmPassword">Подтвердите пароль</label>
+                            <input type="password" id="confirmPassword" placeholder="Повторите ваш пароль" required>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="birthdate">Дата рождения</label>
+                            <input type="date" id="birthdate" required>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="country">Страна</label>
+                            <select id="country" required>
+                                <option value="">Выберите страну</option>
+                                <option value="ru">Россия</option>
+                                <option value="by">Беларусь</option>
+                                <option value="kz">Казахстан</option>
+                                <option value="ua">Украина</option>
+                                <option value="other">Другая</option>
+                            </select>
+                        </div>
+    
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="terms" required>
+                            <label for="terms">Я соглашаюсь с <a href="./terms-of-use.html">Условиями использования</a> и <a href="./confidentiality.html">Политикой конфиденциальности</a></label>
+                        </div>
+    
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="newsletter">
+                            <label for="newsletter">Я хочу получать информацию о новых коллекциях и специальных предложениях</label>
+                        </div>
+    
+                        <button type="submit" class="btn btn-primary">СОЗДАТЬ АККАУНТ</button>
+                    </form>
+    
+                    <!-- <div class="divider">
+                        <span>или</span>
+                    </div>
+    
+                    <div class="social-registration">
+                        <a href="#" class="social-btn">
+                            <i>📘</i> Facebook
+                        </a>
+                        <a href="#" class="social-btn">
+                            <i>📷</i> Instagram
+                        </a>
+                        <a href="#" class="social-btn">
+                            <i>🐦</i> Twitter
+                        </a>
+                    </div> -->
+    
+                    <div class="login-link">
+                        Уже есть аккаунт? <a href="./login.html">Войдите здесь</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <footer>
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="./confidentiality.html">Политика конфиденциальности</a>
+                </div>
+                <p class="copyright">© 2025 BRAINROT FIGURES. Все права защищены.</p>
+            </div>
+        </footer>
+</body>
+</html>

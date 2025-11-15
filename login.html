@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Олег Соколов, Глеб Галкин">
+    <title>Войти | BrainrotShop</title>
+    <link rel="stylesheet" href="./css/style-login.css">
+    <!-- <link rel="stylesheet" href="./css/style-adaptive.css"> -->
+    <link rel="stylesheet" href="./css/style-adaptive-v2.css">
+</head>
+<body>
+    <nav>
+        <a href="./index.html" class="logo-mobile">BRAINROT</a>
+
+        <div class="logo">BRAINROT</div>
+        
+        <div class="nav-center">
+            <ul class="nav-links">
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./figures.html">Фигурки</a></li>
+                <li><a href="./about.html">О нас</a></li>
+                <li><a href="./contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+        
+        <div class="nav-auth">
+            <a href="./login.html" class="auth-btn login-btn">Войти</a>
+            <a href="./registration.html" class="auth-btn register-btn">Регистрация</a>
+        </div>
+    </nav>
+
+    <section class="login-page">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <h1>ВОЙТИ</h1>
+                    <p>С возвращением в Brainrot Figures!</p>
+                </div>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Электронная почта</label>
+                        <input type="email" id="email" placeholder="your@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <div class="password-container">
+                            <input type="password" id="password" placeholder="Введите ваш пароль" required>
+                            <button type="button" class="toggle-password" id="togglePassword">👁️</button>
+                        </div>
+                    </div>
+
+                    <div class="remember-forgot">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Запомнить меня</label>
+                        </div>
+                        <a href="./recovery.html" class="forgot-password">Забыли пароль?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">ВОЙТИ</button>
+                </form>
+
+                <!-- <div class="divider">
+                    <span>или войти с помощью</span>
+                </div>
+
+                <div class="social-login">
+                    <a href="#" class="social-btn">
+                        <i>📘</i> Facebook
+                    </a>
+                    <a href="#" class="social-btn">
+                        <i>📷</i> Instagram
+                    </a>
+                    <a href="#" class="social-btn">
+                        <i>🐦</i> Twitter
+                    </a>
+                </div> -->
+
+                <div class="register-link">
+                    Нет аккаунта? <a href="./registration.html">Зарегистрируйтесь здесь</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="./confidentiality.html">Политика конфиденциальности</a>
+            </div>
+            <p class="copyright">© 2025 BRAINROT FIGURES. Все права защищены.</p>
+        </div>
+    </footer>
+    <script src="./js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+.burger-btn {
+    width: 30px;
+    height: 0px;
+    position: relative;
+    display: none;
+    cursor: pointer;
+    z-index: 100;
+}
+
+.burger-btn span {
+    background: black;
+    display: block;
+    height: 3.84px;
+    position: absolute;
+    width: 34px;
+    z-index: 100;
+}
+
+.burger-btn span::before,
+.burger-btn span::after {
+    background: black;
+    content: "";
+    display: block;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 100;
+    transition-duration: 0.8s;
+}
+
+.burger-btn span::before {
+    top: -8px;
+}
+
+.burger-btn span::after {
+    top: 8px;
+}
+
+.burger-btn.active span {
+    background: transparent;
+}
+
+.burger-btn.active span::before {
+    transition: transform 0.8s;
+    transform: rotateZ(45deg);
+    top: 0;
+    background-color: grey;
+}
+
+.burger-btn.active span::after {
+    transition: transform 0.8s;
+    transform: rotateZ(-45deg);
+    top: 0;
+    background-color: grey;
+}
+
+@media screen and (max-width:948px) {
+    .navigation {
+        position: relative;
+    }
+
+    .nav-center {
+        position: fixed;
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        height: 100%;
+        width: 100%;
+        left: 100%;
+        transition: all 0.6s ease 0s;
+        z-index: 2000;
+        background-color: #e91e63;
+        /* margin-bottom: -103%; */
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 58px;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding-top: 20px;
+    }
+
+    .nav-auth {
+        padding-right: 30%;
+        z-index: 12500;
+    }
+
+    .burger-btn {
+        display: flex;
+        position: fixed;
+        z-index: 5000;
+        padding-left: 90%;
+    }
+
+    .burger-btn {
+        display: flex;
+        /* position: absolute; */
+        /* background-color: white; */
+        z-index: 5000;
+        padding-top: 4.5%;
+    }
+
+    .burger-btn span {
+        z-index: 5000;
+    }
+
+
+    .active {
+        left: 25%;
+    }
+
+
+}
